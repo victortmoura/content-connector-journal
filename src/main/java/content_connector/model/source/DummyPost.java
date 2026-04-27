@@ -1,4 +1,4 @@
-package content_connector.source;
+package content_connector.model.source;
 
 import java.util.List;
 
